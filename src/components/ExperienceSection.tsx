@@ -18,7 +18,7 @@ const ExperienceSection = () => {
       id: "01",
       period: "Apr 2026 – Present",
       title: "Marketing Coordinator",
-      company: "Northeastern University, Boston",
+      company: "Community Service & Civic Engagement, Northeastern University",
       description:
         "I'm growing Instagram and LinkedIn for civic engagement programs with real strategy behind each post—averaging 5,000+ views while thinking about platform nuance, posting cadence, and what actually lands. It's part data, part intuition, all about keeping people connected to the work.",
     },
@@ -41,8 +41,8 @@ const ExperienceSection = () => {
     {
       id: "04",
       period: "Jan 2026 – Apr 2026",
-      title: "Marketing & Events Assistant",
-      company: "Community Service & Civic Engagement, Northeastern University",
+      title: "Marketing & Events Assistant (Co-op)",
+      company: "Northeastern University, Boston",
       description:
         "This was the rhythm work: writing weekly newsletters to 6,000+ people, hitting 39–40% open rates every single week, producing events end-to-end, and growing the program following 25% through branded graphics and timing. I learned early that consistency beats perfection.",
     },
@@ -57,7 +57,7 @@ const ExperienceSection = () => {
     {
       id: "06",
       period: "Sep 2025 – Dec 2025",
-      title: "PR & Digital Communications Coordinator",
+      title: "PR & Digital Communications Coordinator (Co-op)",
       company: "Fourddo (Non-Profit), Boston",
       description:
         "Came in as one of two founding comms hires and helping build the social playbook from scratch—content calendars, posting strategy, the whole thing. Designed donor-facing decks, annual reports, and toolkits, and helped a budding youth advocacy nonprofit find its voice across platforms.",
