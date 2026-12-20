@@ -16,15 +16,15 @@ const ExperienceSection = () => {
   const experiences = [
     {
       id: "01",
-      period: "Apr 2026 – Present",
+      period: "Apr 2026 – Dec 2026",
       title: "Marketing Coordinator",
       company: "Community Service & Civic Engagement, Northeastern University",
       description:
-        "I'm growing Instagram and LinkedIn for civic engagement programs with real strategy behind each post—averaging 5,000+ views while thinking about platform nuance, posting cadence, and what actually lands. It's part data, part intuition, all about keeping people connected to the work.",
+        "I'm growing Instagram and LinkedIn for civic engagement programs with real strategy behind each post—averaging 5,000+ views while thinking about platform nuance, posting cadence, and what actually lands. It's part data, part intuition, all about keeping people connected to the work. Built an internal SharePoint site for program participants, bringing key information onto one platform instead of scattering it across multiple channels.",
     },
     {
       id: "02",
-      period: "Sep 2025 – Present",
+      period: "Sep 2025 – Dec 2026",
       title: "Program Assistant",
       company: "Center for Emerging Markets, D'Amore-McKim School of Business",
       description:
@@ -32,6 +32,14 @@ const ExperienceSection = () => {
     },
     {
       id: "03",
+      period: "Aug 2026 – Oct 2026",
+      title: "Fulbright Scholarship Consultant",
+      company: "Northeastern University, Undergraduate Research and Fellowship Office",
+      description:
+        "Guided Fulbright applicants through their Research and English Teaching Assistant (ETA) application essays, coaching them on structure, framing, and word choice from first draft to final submission.",
+    },
+    {
+      id: "04",
       period: "Apr 2026 – May 2026",
       title: "Predictive Analysis & Donor Strategy Consultant (Project)",
       company: "Universal Promise, Rhode Island",
@@ -39,7 +47,7 @@ const ExperienceSection = () => {
         "Collaborated on a donor predictive model using logistic regression to help a nonprofit director prioritize outreach. Translated the methodology into clear user prompts and designed presentation materials so staff could actually use it—making data accessible without dumbing it down.",
     },
     {
-      id: "04",
+      id: "05",
       period: "Jan 2026 – Apr 2026",
       title: "Marketing & Events Assistant (Co-op)",
       company: "Northeastern University, Boston",
@@ -47,7 +55,7 @@ const ExperienceSection = () => {
         "This was the rhythm work: writing weekly newsletters to 6,000+ people, hitting 39–40% open rates every single week, producing events end-to-end, and growing the program following 25% through branded graphics and timing. I learned early that consistency beats perfection.",
     },
     {
-      id: "05",
+      id: "06",
       period: "Oct 2025 – Feb 2026",
       title: "PR & Content Strategist (Project)",
       company: "Innovate Tech X, Charlotte, NC",
@@ -55,7 +63,7 @@ const ExperienceSection = () => {
         "Audited the entire brand messaging and digital presence, then built a content and PR strategy to support a national rebranding. Built social calendars for TikTok, Instagram, Facebook, and LinkedIn—thinking platform-specific, narrative-led, launch-ready.",
     },
     {
-      id: "06",
+      id: "07",
       period: "Sep 2025 – Dec 2025",
       title: "PR & Digital Communications Coordinator (Co-op)",
       company: "Fourddo (Non-Profit), Boston",
@@ -63,7 +71,7 @@ const ExperienceSection = () => {
         "Came in as one of two founding comms hires and helping build the social playbook from scratch—content calendars, posting strategy, the whole thing. Designed donor-facing decks, annual reports, and toolkits, and helped a budding youth advocacy nonprofit find its voice across platforms.",
     },
     {
-      id: "07",
+      id: "08",
       period: "Feb 2025 – May 2025",
       title: "Media Relations Volunteer (Project)",
       company: "Stockhands Horses for Healing",
@@ -71,7 +79,7 @@ const ExperienceSection = () => {
         "Think: nonprofit meets press hustle. I built a custom list of 20+ niche journalists and crafted pitches that actually got read. My press kits? Emotion-led, design-first, and donor-ready. I also cleaned up past comms with a tone audit and left them with templates + takeaways to keep the momentum going.",
     },
     {
-      id: "08",
+      id: "09",
       period: "May 2023 – Apr 2024",
       title: "Head of Public Relations",
       company: "Sophia College, Mumbai",
@@ -79,7 +87,7 @@ const ExperienceSection = () => {
         "I led a full-blown PR refresh for the entire college—rewriting how we spoke to students, faculty, and alumni. I managed a 15+ person media team and turned chaotic channels into a cohesive brand system. Press placements jumped by 30%, and we finally stopped that endless WhatsApp rumor cycle with cleaner, segmented comms.",
     },
     {
-      id: "09",
+      id: "10",
       period: "Oct 2021 – Mar 2023",
       title: "Head of Events Team",
       company: "Kaleidoscope Fest, Sophia College",
@@ -87,7 +95,7 @@ const ExperienceSection = () => {
         "This was the big one: 20,000 attendees, 30+ crew, 12+ new events launched yearly. I ran all logistics—from backstage flow to vendor ops—while helping rebrand the fest with a more Gen Z vibe. My sponsorship decks landed 20+ barter deals, and digital reach? Up by 25% that year.",
     },
     {
-      id: "10",
+      id: "11",
       period: "Jan 2023 – Feb 2023",
       title: "Event Logistics & Marketing Volunteer",
       company: "The Lil Flea Festival",
@@ -98,7 +106,7 @@ const ExperienceSection = () => {
 
   const volunteerExperiences = [
     {
-      id: "11",
+      id: "12",
       period: "Dec 2023 – May 2024",
       title: "Volunteer",
       company: "Welfare of Stray Dogs (Mumbai, India)",
@@ -106,7 +114,7 @@ const ExperienceSection = () => {
         "Helped manage rescues, coordinate adoption events, and support awareness drives—six months of fur, fieldwork, and figuring out how to communicate with both people and puppies.",
     },
     {
-      id: "12",
+      id: "13",
       period: "2021 – 2023",
       title: "NSS Volunteer",
       company: "National Service Scheme (NSS), Sophia College",
@@ -114,7 +122,7 @@ const ExperienceSection = () => {
         "Served consistently for two years on community outreach and social justice projects, including organizing blood donation camps, conducting street plays, and running education drives in underserved areas.",
     },
     {
-      id: "13",
+      id: "14",
       period: "Jan 2025 – Present",
       title: "Tutor",
       company: "826 Boston",

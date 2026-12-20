@@ -169,9 +169,9 @@ export default function AboutSection() {
               <div className="lg:col-span-5 lg:col-start-8 flex items-start justify-center order-3 lg:order-4">
                 <div className="w-full">
                   <p className="text-base sm:text-lg leading-relaxed tracking-wide font-normal">
-                  With roots in history and a master&apos;s in corporate comms underway, I work where strategy meets storytelling. I&apos;ve led PR campaigns, managed events, built media kits, and written copy that carries emotional weight. I love moodboards and spreadsheets equally, and nothing satisfies me more than a ticked-off to-do list.
+                  With roots in history and a freshly finished master&apos;s in corporate comms, I work where strategy meets storytelling. I&apos;ve led PR campaigns, managed events, built media kits, and written copy that carries emotional weight. I love moodboards and spreadsheets equally, and nothing satisfies me more than a ticked-off to-do list.
                   <br /><br />
-                  Off the clock, I&apos;m reading, doomscrolling, trend chasing (currently scouting the best matcha spots in town), and hunting down the best bites in Boston. Mike&apos;s Pastry is hands down my favorite. I can also talk endlessly about F1, not just the racing, but the branding, fan culture, and marketing that powers it.
+                  Off the clock, I&apos;m reading, doomscrolling, trend chasing (currently scouting the best matcha spots in town), and hunting down the best bites in Boston. I always appreciate a good food recommendation. I can also talk endlessly about F1, not just the racing, but the branding, fan culture, and marketing that powers it.
                   </p>
 
                   {/* Skills section - below second paragraph */}
