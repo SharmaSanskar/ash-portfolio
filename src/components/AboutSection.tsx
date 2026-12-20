@@ -11,7 +11,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import AboutMarquee from "./AboutMarquee";
 
 // Register GSAP plugins
 if (typeof window !== "undefined") {
@@ -31,18 +30,6 @@ export default function AboutSection() {
     "Observant",
     "Adaptable",
     "Creative",
-  ];
-
-  const marqueeSkills = [
-    "Social Media Strategy",
-    "Public Relations",
-    "Digital Content Creation",
-    "Brand Storytelling",
-    "Crisis Communication",
-    "Event Planning & Sponsorships",
-    "Campaign Development",
-    "Stakeholder Engagement",
-    "Digital Marketing",
   ];
 
   const handleAnimationComplete = () => {
@@ -281,10 +268,6 @@ export default function AboutSection() {
           </div>
         </div>
       </div>
-
-      {/* Marquee sections */}
-      <AboutMarquee skills={marqueeSkills} direction="left" duration={420} />
-      <AboutMarquee skills={marqueeSkills} direction="right" duration={420} />
     </div>
   );
 }

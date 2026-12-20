@@ -83,7 +83,7 @@ export default function HeroSection() {
             </div>
 
             {/* Buttons - come second on mobile */}
-            <div className="flex gap-4 text-sm order-2 lg:order-1">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-4 text-sm order-2 lg:order-1">
               <a 
                 href="https://www.linkedin.com/in/ashmika-r"
                 target="_blank"
@@ -98,6 +98,12 @@ export default function HeroSection() {
               >
                 Resume
               </button>
+              <a
+                href="#eportfolio"
+                className="px-6 py-1 rounded-full border-2 border-light-border hover:bg-light-text/10 transition whitespace-nowrap"
+              >
+                MS ePortfolio ↓
+              </a>
             </div>
           </div>
         </div>
